@@ -1,0 +1,205 @@
+/* @define-color base rgba(174, 0, 255, 0.5); */
+/* @define-color base rgb(255, 0, 0); */
+@define-color basealpha rgba(0, 204, 255, 0.05);
+
+* {
+	font-family:
+		"JetBrainsMono Nerd Font Propo", "Font Awesome 7 Brands",
+		"Font Awesome 7 Free", "Font Awesome 7 Free Solid", sans-serif;
+	color: #ffffff;
+	font-size: 15px;
+}
+
+window#waybar.hdmi {
+	background: transparent;
+	/* border-bottom: 1px solid @base; */
+}
+
+.modules-left {
+	background: rgba(50, 50, 50, 0.8);
+	border-radius: 10px;
+	margin: 5px 0 5px 5px;
+}
+
+#custom-menu {
+	color: #1793d1;
+	border-radius: 10px 0 0 10px;
+}
+
+#custom-menu:hover {
+	background: #1793d1;
+	color: black;
+}
+
+#custom-menu,
+#custom-brave,
+#custom-explorer,
+#custom-terminal,
+#custom-vscode,
+#custom-spotify,
+#custom-steam,
+#custom-discord {
+	transition: all 0.3s;
+	padding: 0 1em;
+}
+
+#custom-brave {
+	color: #fe4501;
+}
+
+#custom-brave:hover {
+	background: #fe4501;
+	color: black;
+}
+
+#custom-explorer {
+	color: #0080ff;
+}
+
+#custom-explorer:hover {
+	background: #0080ff;
+	color: black;
+}
+
+#custom-terminal {
+	color: #00ff00;
+}
+
+#custom-terminal:hover {
+	background: #00ff00;
+	color: black;
+}
+
+#custom-vscode {
+	color: #23a5f1;
+}
+
+#custom-vscode:hover {
+	background: #23a5f1;
+	color: black;
+}
+
+#custom-spotify {
+	color: #18d860;
+}
+
+#custom-spotify:hover {
+	background: #18d860;
+	color: black;
+}
+
+#custom-steam {
+	color: #c5c2c1;
+}
+
+#custom-steam:hover {
+	background-color: #c5c2c1;
+	color: black;
+}
+
+#custom-discord {
+	color: #7289da;
+	border-radius: 0 10px 10px 0;
+}
+
+#custom-discord:hover {
+	background: #7289da;
+	color: white;
+}
+
+.modules-right {
+	background: rgba(50, 50, 50, 0.8);
+	border-radius: 10px;
+	margin: 5px 5px 0 0;
+}
+
+#mpris,
+#pulseaudio,
+#pulseaudio-slider,
+#clock,
+#tray {
+	padding: 0 1em;
+}
+
+#mpris.spotify {
+	color: #18d860;
+	border-radius: 10px 0 0 10px;
+}
+
+#mpris.spotify:hover {
+	background-color: #18d860;
+	color: black;
+}
+
+#mpris.brave {
+	color: #fe4501;
+	border-radius: 10px 0 0 10px;
+}
+
+#mpris.brave:hover {
+	background-color: #fe4501;
+	color: black;
+}
+
+#pulseaudio-slider {
+	padding-right: 0;
+	margin: 0;
+}
+
+#pulseaudio-slider slider {
+	min-height: 0px;
+	min-width: 0px;
+	opacity: 0;
+	background-image: none;
+	border: none;
+	box-shadow: none;
+}
+
+#pulseaudio-slider trough {
+	min-height: 10px;
+	min-width: 100px;
+	border-radius: 5px;
+	background: black;
+}
+
+#pulseaudio-slider highlight {
+	min-width: 10px;
+	border-radius: 5px;
+	background: green;
+}
+
+#tray menu {
+	background: rgb(61, 61, 61);
+	border-radius: 10px;
+	padding: 0;
+}
+
+#tray menu menuitem {
+	border-radius: 10px;
+}
+
+#tray menu menuitem:disabled label {
+	color: rgb(149, 149, 149);
+}
+
+menu {
+	border-radius: 10px;
+	background: #161320;
+	color: #b5e8e0;
+	padding: 0;
+}
+
+menuitem {
+	border-radius: 10px;
+}
+
+#custom-power {
+	border-radius: 0 10px 10px 0;
+	padding: 0 1em;
+	color: red;
+}
+
+#custom-power:hover {
+	background: red;
+	color: black;
+}

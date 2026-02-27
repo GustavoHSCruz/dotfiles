@@ -1,0 +1,9 @@
+[opener]
+video = [
+    { run = '/usr/bin/vlc "$@"', orphan = true, desc = "VLC", for = "unix" },
+]
+
+[open]
+rules = [
+    { mime = "video/*", use = "video" },
+]

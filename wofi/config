@@ -1,0 +1,11 @@
+mode=drun
+show=drun
+location=4
+width=500
+height=1000
+prompt=Buscar
+insensitive=false
+allow_images=true
+image_size=24
+display_generic=true
+columns=1

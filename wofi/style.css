@@ -1,0 +1,41 @@
+* {
+	font-family: "JetBrainsMono Nerd Font";
+}
+
+window {
+	margin: 5px;
+	border: 2px solid rgb(0, 204, 255);
+	background-color: rgba(0, 60, 74, 0.9);
+	color: white;
+	border-radius: 10px;
+}
+
+#entry {
+	padding: 5px;
+	margin: 0;
+	outline: none;
+}
+
+#entry:selected {
+	background: rgba(0, 33, 41, 0.5);
+}
+
+#input {
+	background: rgba(0, 60, 74, 1);
+	font-weight: bold;
+	color: white;
+}
+
+#selected {
+	font-weight: bold;
+}
+
+#outer-box {
+	padding: 5px;
+}
+
+#expander-box {
+	background: transparent;
+	color: lightgray;
+	font-style: italic;
+}
